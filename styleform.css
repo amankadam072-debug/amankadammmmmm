@@ -1,0 +1,95 @@
+
+body {
+    background-image: url("aman.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.registration-container {
+    width: 500px;
+    max-width: 95%;
+    padding: 35px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    margin: 30px auto;
+}
+
+.registration-container h1 {
+    text-align: center;
+    color: #243b55;
+    margin-bottom: 10px;
+}
+
+.registration-container p {
+    text-align: center;
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.registration-container .input-group {
+    margin-bottom: 18px;
+}
+
+.registration-container .input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.registration-container input,
+.registration-container select,
+.registration-container textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+.registration-container textarea {
+    resize: vertical;
+}
+
+.registration-container input:focus,
+.registration-container select:focus,
+.registration-container textarea:focus {
+    outline: none;
+    border-color: #243b55;
+}
+
+.terms {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    font-size: 13px;
+}
+
+.terms input {
+    width: auto;
+}
+
+.registration-container .login-btn {
+    width: 100%;
+}
+
+.registration-container .signup {
+    margin-top: 20px;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .registration-container {
+        padding: 22px;
+    }
+}
+
+body {
+    min-height: 100vh;
+    padding: 20px 0;
+}
+.message { margin-top: 14px; font-size: 14px; text-align: center; }
+.message.error { color: #b00020; }
+.message.success { color: #137333; }

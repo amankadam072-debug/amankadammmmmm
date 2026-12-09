@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyStore | Premium E-Commerce</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- GOOGLE MAPS API (Corrected URL) -->
+  <script 
+  src="https://maps.googleapis.com/maps/api/js?key=AIzaSyAllSvNO-Fs6BONIV3lJNzRK550l3svoG8&libraries=places&callback=initMap&loading=async" 
+  async defer>
+</script>
+
+  <link rel="stylesheet" href="shop.css">
+  <script src="shop.js" defer></script>
+</head>
+<body>
+
+  <!-- TOP NAVIGATION BAR -->
+  <nav class="navbar">
+    <a href="#" class="logo">My<span>Store</span></a>
+    
+    <div class="search-container">
+      <input type="text" id="searchInput" placeholder="Search for products...">
+      <button id="searchBtn">🔍</button>
+    </div>
+
+    <div class="nav-links">
+      <span id="welcomeUser" class="user-greeting">Welcome!</span>
+      <button id="cartBtn" class="cart-btn">
+        🛒 Cart <span id="cartCount" class="cart-count">0</span>
+      </button>
+      <button id="logoutBtn" class="logout-btn">Logout</button>
+    </div>
+  </nav>
+
+  <!-- HERO BANNER -->
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Upgrade Your Tech.</h1>
+      <p>Discover the latest gadgets and accessories at unbeatable prices.</p>
+      <a href="#product-section" class="hero-btn">Shop Now</a>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="shop-container" id="product-section">
+    <div class="section-header">
+      <h2>Featured Products</h2>
+      
+      <div class="filters">
+        <button class="filter-btn active" data-category="all">All</button>
+        <button class="filter-btn" data-category="audio">Audio</button>
+        <button class="filter-btn" data-category="wearable">Wearables</button>
+        <button class="filter-btn" data-category="accessory">Accessories</button>
+      </div>
+    </div>
+    
+    <div class="product-grid" id="productGrid"></div>
+  </main>
+
+  <!-- STORE LOCATION SECTION -->
+  <section class="location-section">
+    <div class="location-header">
+      <h2>Visit Our Store</h2>
+      <p>Find us at our physical location</p>
+    </div>
+    
+    <div class="location-container">
+      <div id="map" class="map-box"></div>
+      
+      <div class="address-details">
+        <h3>Store Address</h3>
+        <p id="storeAddress">Loading address...</p>
+        
+        <div class="address-grid">
+          <div class="address-item">
+            <span class="label">City:</span>
+            <span id="cityName">-</span>
+          </div>
+          <div class="address-item">
+            <span class="label">State:</span>
+            <span id="stateName">-</span>
+          </div>
+          <div class="address-item">
+            <span class="label">Country:</span>
+            <span id="countryName">-</span>
+          </div>
+          <div class="address-item">
+            <span class="label">PIN Code:</span>
+            <span id="pinCode">-</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CART MODAL -->
+  <div id="cartModal" class="modal hidden">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Your Shopping Cart</h3>
+        <button id="closeCart" class="close-btn">&times;</button>
+      </div>
+      <ul id="cartItems"></ul>
+      <div class="cart-footer">
+        <div class="cart-total">
+          <strong>Total:</strong> <span id="cartTotal">₹0.00</span>
+        </div>
+        <button class="checkout-btn">Checkout</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- CHECKOUT SUCCESS MODAL -->
+  <div id="successModal" class="modal hidden">
+    <div class="modal-content" style="text-align: center;">
+      <div style="font-size: 60px; color: #10b981; margin-bottom: 20px;">✔</div>
+      <h2 style="color: #1e293b; margin-bottom: 10px;">Order Placed Successfully!</h2>
+      <p style="color: #64748b; margin-bottom: 25px;">Thank you for shopping with us. Your items are on the way!</p>
+      <button id="continueShoppingBtn" class="checkout-btn" style="background: #1e293b;">Continue Shopping</button>
+    </div>
+  </div>
+
+</body>
+</html>

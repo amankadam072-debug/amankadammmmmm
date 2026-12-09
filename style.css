@@ -1,0 +1,123 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #141e30, #243b55);
+}
+
+.login-container {
+    width: 380px;
+    padding: 40px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.login-container h1 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #243b55;
+}
+
+.login-container p {
+    text-align: center;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    outline: none;
+}
+
+.input-group input:focus {
+    border-color: #243b55;
+}
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.options a {
+    color: #243b55;
+    text-decoration: none;
+}
+
+.login-btn {
+      margin-top:10px;
+    width: 100%;
+    padding: 13px;
+    background: #243b55;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.login-btn:hover {
+    background: #141e30;
+}
+
+.signup {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 14px;
+}
+
+.signup a {
+    color: #243b55;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.registration-btn {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 10px;
+    background: #243b55;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 7px;
+    font-size: 16px;
+}
+
+.registration-btn:hover {
+    background: #141e30;
+}
+
+.message { margin-top: 14px; font-size: 14px; text-align: center; }
+.message.error { color: #b00020; }
+.message.success { color: #137333; }
+.dashboard-container { width: min(520px, 95%); }
+.dashboard-container #dashboardDetails { margin: 22px 0; line-height: 1.7; overflow-wrap: anywhere; }
+.dashboard-container #dashboardDetails p { text-align: left; margin: 8px 0; color: #333; }
